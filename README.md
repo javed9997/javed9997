@@ -15,7 +15,8 @@
 
 ## 🛠️ Technical Skills
 
-- **Programming:** Python Java, C++
+- **Programming:** Python, JavaScript, C++
+- **Web Technologies:** HTML, CSS
 - **Database:** SQL, PostgreSQL, MySQL
 - **Data Analysis:** Pandas, NumPy, Excel
 - **Data Visualization:** Power BI, DAX, Matplotlib, Seaborn

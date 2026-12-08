@@ -15,7 +15,7 @@
 
 ## 🛠️ Technical Skills
 
-- **Programming:** Python
+- **Programming:** Python Java, C++
 - **Database:** SQL, PostgreSQL, MySQL
 - **Data Analysis:** Pandas, NumPy, Excel
 - **Data Visualization:** Power BI, DAX, Matplotlib, Seaborn
@@ -49,10 +49,6 @@ To build a successful career as a Data Analyst or Business Intelligence professi
 - **GitHub:** [@javed9997](https://github.com/javed9997)
 - **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/)
 - **Email:** jmailk51458@gmail.com
-
-## 🤝 Connect With Me
-
-- GitHub: [javed9997](https://github.com/javed9997)
 
 ⭐ Thanks for visiting my profile!
 
